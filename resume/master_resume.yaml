@@ -1,0 +1,181 @@
+# contact:
+#   name: "Your Name"
+#   email: "you@email.com"
+#   phone: "+1 (555) 000-0000"
+#   location: "City, Country"
+#   linkedin: "linkedin.com/in/yourprofile"
+#   github: "github.com/yourhandle"
+#   portfolio: "yoursite.com"
+
+# summary:
+#   default: >
+#     Software engineer with 5+ years building scalable backend systems and
+#     leading cross-functional product teams. Strong in Python, distributed systems,
+#     and cloud-native architecture.
+#   # Agent will pick/rewrite based on JD
+
+# skills:
+#   languages: [Python, TypeScript, Go, SQL, Bash]
+#   frameworks: [FastAPI, Django, React, Node.js, LangChain]
+#   cloud: [AWS, GCP, Docker, Kubernetes, Terraform]
+#   databases: [PostgreSQL, Redis, MongoDB, SQLite]
+#   ai_ml: [LLMs, RAG, LangGraph, Ollama, scikit-learn, PyTorch]
+#   tools: [Git, GitHub Actions, Jira, Figma, Postman]
+
+# experience:
+#   - id: "senior-eng-acme"
+#     title: "Senior Software Engineer"
+#     company: "Acme Corp"
+#     location: "Remote"
+#     start: "2022-01"
+#     end: "present"
+#     tags: [backend, python, aws, leadership, scalability]  # for agent selection
+#     bullets:
+#       - "Led migration of monolith to microservices, reducing p99 latency by 60%"
+#       - "Built real-time data pipeline processing 500K events/day using Kafka and Python"
+#       - "Mentored team of 4 engineers; introduced code review standards and reduced bugs by 35%"
+#       - "Architected multi-tenant SaaS platform serving 200+ enterprise clients on AWS"
+#       - "Reduced AWS infrastructure cost by $40K/year through right-sizing and spot instances"
+
+#   - id: "mid-eng-startupx"
+#     title: "Software Engineer"
+#     company: "StartupX"
+#     location: "New York, NY"
+#     start: "2019-06"
+#     end: "2021-12"
+#     tags: [fullstack, react, node, postgres, startup]
+#     bullets:
+#       - "Built customer-facing analytics dashboard (React + D3) used by 10K+ users daily"
+#       - "Designed RESTful APIs with Node.js serving 2M+ requests/month"
+#       - "Implemented CI/CD pipeline with GitHub Actions cutting deploy time from 45min to 8min"
+#       - "Integrated Stripe payment flow; processed $2M+ in transactions with zero downtime"
+
+#   - id: "intern-bigco"
+#     title: "Software Engineering Intern"
+#     company: "BigCo Inc."
+#     location: "San Francisco, CA"
+#     start: "2018-06"
+#     end: "2018-12"
+#     tags: [intern, java, spring, sql, learning]
+#     bullets:
+#       - "Developed internal tooling for the data team using Java Spring Boot and PostgreSQL"
+#       - "Automated weekly reporting pipeline saving 8 hours/week of manual work"
+
+# projects:
+#   - id: "rag-engine"
+#     title: "Open-Source RAG Engine"
+#     url: "github.com/yourhandle/rag-engine"
+#     tags: [ai, rag, python, llm, open-source]
+#     bullets:
+#       - "Built production-ready RAG pipeline with LangChain + Chroma for document Q&A"
+#       - "2K+ GitHub stars; used by 50+ companies in production"
+
+#   - id: "devtools-cli"
+#     title: "DevTools CLI"
+#     url: "github.com/yourhandle/devtools-cli"
+#     tags: [cli, developer-tools, python, open-source]
+#     bullets:
+#       - "CLI tool to scaffold, lint, and deploy microservices — 500+ downloads/month"
+
+# education:
+#   - degree: "B.S. Computer Science"
+#     institution: "State University"
+#     year: "2019"
+#     gpa: "3.8/4.0"
+#     relevant_courses: [Data Structures, Algorithms, Distributed Systems, ML Fundamentals]
+
+# certifications:
+#   - "AWS Certified Solutions Architect – Associate (2023)"
+#   - "Google Cloud Professional Data Engineer (2022)"
+
+contact:
+  name: "Teja Kumar G S"
+  email: "jayaramteja6@email.com"
+  phone: "+91-6383766950"
+  location: "Chennai, India"
+  linkedin: "https://www.linkedin.com/in/teja-kumar-g-s-373b6733a/"
+  github: "https://github.com/Tejakumar02"
+  portfolio: "https://tejakumar02.github.io/Portfolio/"
+
+summary:
+  default: >
+    AI Engineer with hands-on experience designing, prototyping, and deploying AI solutions
+    using LLMs and RAG architectures. Skilled in Python, LangChain, and Hugging Face,
+    with experience deploying models in on-prem and cloud environments. Strong foundation
+    in deep learning, NLP, and production AI systems with a focus on scalable deployment
+    and real-world performance.
+
+skills:
+  languages: [Python]
+  frameworks: [FastAPI, Flask, LangChain, Hugging Face]
+  cloud: [AWS (EC2, S3, SageMaker - awareness), Azure AI Services (foundational), Docker]
+  databases: [ChromaDB]
+  ai_ml: [GPT-4, Claude, Ollama, Mistral, LLaMA, RAG, NLP, Deep Learning, YOLO, OpenCV, embeddings]
+  tools: [Git, Linux]
+
+experience:
+  - id: "ai-eng-defect-scanner"
+    title: "AI Engineer Intern"
+    company: "Defect Scanner"
+    location: "On-site"
+    start: "2025-07"
+    end: "2026-01"
+    tags: [computer-vision, yolo, deployment, python, mlops]
+    bullets:
+      - "Deployed YOLO-based computer vision models in on-prem environments with full ML pipeline (17K+ images, mAP50 0.98)"
+      - "Built Flask REST API for real-time inference achieving 13+ FPS"
+      - "Monitored production models, identified bottlenecks, and optimized latency and throughput"
+      - "Designed scalable, modular inference architecture with senior engineers"
+      - "Created technical documentation including system architecture and API specs"
+
+  - id: "ai-eng-fdai"
+    title: "AI Engineer Intern"
+    company: "FDAI"
+    location: "On-site"
+    start: "2024-12"
+    end: "2025-06"
+    tags: [llm, rag, langchain, nlp, ai-agents]
+    bullets:
+      - "Built RAG pipeline using LangChain with document chunking, embeddings, and LLM-based Q&A"
+      - "Developed AI solutions using Ollama (Mistral, LLaMA) for summarization and QA"
+      - "Integrated Hugging Face models for NLP tasks and OCR tools like PaddleOCR and Tesseract"
+      - "Deployed models in air-gapped on-prem environments"
+      - "Created FastAPI demos exposing AI capabilities via REST APIs"
+
+projects:
+  - id: "rag-doc-system"
+    title: "RAG-Powered Document Intelligence System"
+    url: "github.com/yourhandle/rag-project"
+    tags: [rag, llm, langchain, chromadb]
+    bullets:
+      - "Built end-to-end RAG pipeline with document chunking, embeddings, and semantic retrieval"
+      - "Integrated LangChain with Ollama for contextual response generation"
+
+  - id: "ai-inference-api"
+    title: "Production AI Inference API"
+    url: "github.com/yourhandle/inference-api"
+    tags: [flask, ml-deployment, docker, api]
+    bullets:
+      - "Developed Flask API for real-time inference at 13+ FPS"
+      - "Designed modular, Docker-ready architecture aligned with AWS deployment patterns"
+
+  - id: "nlp-pipeline"
+    title: "Multi-Model NLP Pipeline"
+    url: "github.com/yourhandle/nlp-pipeline"
+    tags: [nlp, huggingface, fastapi]
+    bullets:
+      - "Integrated OCR, NER, and summarization into unified pipeline"
+      - "Exposed functionality via FastAPI with structured JSON outputs"
+
+education:
+  - degree: "MSc Information Technology"
+    institution: "University of Madras, Guindy, Chennai"
+    year: "2025"
+    gpa: ""
+    relevant_courses: [AI, Machine Learning, NLP]
+
+  - degree: "BSc Computer Science"
+    institution: "Government Arts College, Nandanam, Chennai"
+    year: "2023"
+    gpa: ""
+    relevant_courses: [Data Structures, Algorithms, Computer Networks]
