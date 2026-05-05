@@ -19,7 +19,7 @@ ollama pull llama3.1       # quality, for resume generation
 
 ### 2. Clone & Install
 ```bash
-git clone <your-repo>
+git clone https://github.com/Tejakumar02/job-scraper
 cd job-scraper
 
 python -m venv .venv
